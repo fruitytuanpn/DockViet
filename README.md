@@ -1,8 +1,8 @@
 # Dock Việt
 
-Dock thay taskbar cho Windows 11 với cảnh Việt Nam: Hà Nội, Sài Gòn, Huế, Đà Nẵng, Đà Lạt, Điện Biên Phủ, Sa Pa, miền Tây, Trung thu, Giáng sinh, Tết.
+Dock thay taskbar cho Windows 11 với cảnh Việt Nam: Hà Nội, Sài Gòn, Huế, Đà Nẵng, Đà Lạt, Điện Biên Phủ, Tam Đảo, Sa Pa, miền Tây, Trung thu, Giáng sinh, Tết.
 
-**Bản mới nhất: 1.3.3**
+**Bản mới nhất: 1.4**
 
 ## Cài đặt
 
