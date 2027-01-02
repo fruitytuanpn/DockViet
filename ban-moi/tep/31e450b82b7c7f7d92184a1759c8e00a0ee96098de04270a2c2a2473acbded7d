@@ -1,4 +1,4 @@
-﻿DOCK VIỆT (bản 3.4.1, Windows 10 và 11)
+﻿DOCK VIỆT (bản 3.6, Windows 10 và 11)
 
 BẮT ĐẦU
 Bấm đúp DockViet.exe. Để thư mục này ở một chỗ cố định. Nếu chưa có thư mục "Hinh nen", dock tự tải về trong vài phút đầu.
@@ -9,7 +9,7 @@ CẢNH VÀ HÌNH NỀN
 - Chuột phải vào chỗ trống trên dock > Cảnh. Cảnh chia thành năm nhóm: Việt Nam, Thế giới, Khám phá, Sự kiện, Khác.
 - Việt Nam: Hà Nội, Sài Gòn, Điện Biên Phủ, Huế, Đà Nẵng, Đà Lạt, Tam Đảo, Hà Giang, Ninh Bình, Vịnh Hạ Long, Phú Quốc, Quảng Bình, Cao Bằng, Thanh Hóa, Sa Pa, Miền Tây mùa nước nổi, Khánh Hòa, Hoàng Sa – Trường Sa, hoặc "Mỗi ngày một nơi".
 - Thế giới: Pháp, Mỹ, Nhật Bản, Lào, Trung Quốc, Nga, Triều Tiên, Brazil (Rio de Janeiro), Hà Lan, Tây Ban Nha, Úc. Bấm để chọn; "Mỗi ngày một nơi" chỉ xoay các nơi ở Việt Nam.
-- Khám phá: Tàu Thống Nhất, Văn Miếu – Quốc Tử Giám, Đế chế La Mã, Ai Cập cổ đại, Bạch Đằng 938, Tuyên ngôn Độc lập 1945, Biên giới 1950, Điện Biên Phủ 1954, Ngã ba Đồng Lộc 1968, Thành cổ Quảng Trị 1972, Điện Biên Phủ trên không 1972, Chiến dịch Hồ Chí Minh 1975, Albert Einstein, Stonehenge, Tikal, Đảo Phục Sinh, đền Parthenon, Đạo Phật, khởi nghĩa Hai Bà Trưng, Hưng Đạo Đại Vương, Vua Hùng dựng nước. Khác: Thảo nguyên châu Phi, Vũ trụ, Khủng long, Đại dương xanh, Tây Du Ký. Hai nhóm này sẽ có thêm cảnh ở các bản sau.
+- Khám phá: Tàu Thống Nhất, Văn Miếu – Quốc Tử Giám, Đế chế La Mã, Ai Cập cổ đại, Bạch Đằng 938, Tuyên ngôn Độc lập 1945, Biên giới 1950, Điện Biên Phủ 1954, Ngã ba Đồng Lộc 1968, Thành cổ Quảng Trị 1972, Điện Biên Phủ trên không 1972, Chiến dịch Hồ Chí Minh 1975, Albert Einstein, Stonehenge, Tikal, Đảo Phục Sinh, đền Parthenon, Đạo Phật, khởi nghĩa Hai Bà Trưng, Hưng Đạo Đại Vương, Vua Hùng dựng nước, Thánh Gióng, Thạch Sanh, Tam Quốc. Khác: Thảo nguyên châu Phi, Vũ trụ, Khủng long, Đại dương xanh, Tây Du Ký, Rừng nhiệt đới. Hai nhóm này sẽ có thêm cảnh ở các bản sau.
 - Sự kiện: Tết miền Bắc, Tết miền Nam, Đêm giao thừa, Trung thu, Giáng sinh, Quốc khánh 2/9 (ban ngày có duyệt binh, ban đêm có đèn hội).
 - Trung thu tự bật từ 10 đến 16 tháng 8 âm, Giáng sinh từ 18 đến 25/12, Quốc khánh từ 30/8 đến 3/9. Tắt trong menu Cảnh.
 - "Mưa nắng theo thời tiết thật": thành phố bạn chọn đang mưa, dông, sương mù hay nắng thì cảnh trên dock và hình nền động cũng vậy. Tắt trong menu Cảnh.
@@ -18,7 +18,7 @@ CẢNH VÀ HÌNH NỀN
 - "Hình nền chuyển động": cành đung đưa, lá rơi, mây, chim; ban đêm có sao. Pháo hoa chỉ có ở Đà Nẵng ban đêm và cảnh Giao thừa. Sài Gòn ban ngày có trực thăng kéo cờ, ban đêm có cầu Ba Son lên đèn; Sa Pa và Hà Nội có cờ bay, Đà Nẵng có cáp treo, vòng quay và cầu Sông Hàn xoay lúc ban ngày cho thuyền qua, Ninh Bình có thuyền Tràng An, Hạ Long có thuyền buồm. Tự dừng khi cửa sổ che kín màn hình hoặc khi dùng pin. Tắt được trong menu.
 - Khi bạn làm việc ở cửa sổ khác, tranh tự giảm còn 30 hình/giây cho nhẹ máy; đưa chuột tới dock hoặc nhìn màn hình nền thì về 60.
 - Máy yếu (tối đa 4 luồng CPU hoặc dưới 6 GB RAM): dock tự chạy 30 hình/giây. Nếu vẫn tốn quá 5% CPU thì tự giảm tiếp, cuối cùng để hình nền đứng yên. Muốn nhẹ nhất: bỏ chọn "Hình nền chuyển động".
-- Giữ thư mục "Hinh nen" nằm cạnh DockViet.exe. 122 ảnh 4K trong đó dùng riêng cũng được.
+- Giữ thư mục "Hinh nen" nằm cạnh DockViet.exe. 130 ảnh 4K trong đó dùng riêng cũng được.
 
 BỘ TẾT 2027
 - Chuột phải vào dock > Tết Đinh Mùi 2027: chọn Tết miền Bắc, Tết miền Nam hoặc Đêm giao thừa.
@@ -57,6 +57,7 @@ CÁCH DÙNG
 - Mạng / loa: hiện hình dây mạng, sóng Wi-Fi hoặc cả hai theo kết nối đang dùng. Bấm để mở cài đặt nhanh. Lăn chuột để chỉnh âm lượng.
 - Ô CPU / RAM: phần trăm cả máy đang dùng, chuyển vàng từ 75, đỏ từ 90. Bấm để mở Task Manager. Tắt trong menu chuột phải.
 - Dấu ^ : mở bảng icon chạy ngầm (Zalo, Google Drive, Unikey...). Bấm trái, phải hoặc đúp như trên taskbar. Icon nào không thấy thì mở lại app đó. Cần taskbar gốc: chuột phải vào dock > Hiện taskbar gốc.
+  Hàng dưới của bảng là công cụ Windows: bàn phím ảo (chuột phải: kiểu bàn phím máy tính), đổi ngôn ngữ gõ, thông báo, cài đặt nhanh, biểu tượng cảm xúc, chụp màn hình, xem các cửa sổ, tiện ích.
 - Hiện desktop: bấm vào góc phải dưới cùng của màn hình, hoặc vạch nhỏ ở cuối dock. Mọi cửa sổ thu xuống, bấm lần nữa để mở lại. Tắt góc màn hình trong menu chuột phải.
 - Chuột phải vào chỗ trống trên dock: cách hiển thị, cảnh, hình nền, tiết kiệm CPU, mở cùng Windows, thoát.
 - Nhiều màn hình: chạm chuột vào mép dưới màn hình nào, dock chuyển sang màn hình đó (tắt được trong menu chuột phải).
