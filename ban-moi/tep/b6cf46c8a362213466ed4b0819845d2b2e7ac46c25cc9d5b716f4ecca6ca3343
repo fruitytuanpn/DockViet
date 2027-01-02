@@ -1,4 +1,4 @@
-﻿DOCK VIỆT (bản 1.9, Windows 10 và 11)
+﻿DOCK VIỆT (bản 2.2, Windows 10 và 11)
 
 BẮT ĐẦU
 Bấm đúp DockViet.exe. Để thư mục này ở một chỗ cố định. Nếu chưa có thư mục "Hinh nen", dock tự tải về trong vài phút đầu.
@@ -6,15 +6,19 @@ Lần đầu có cửa sổ "Chào mừng" để chọn cảnh, nơi xem thời 
 Dock tự lấy các app bạn đang ghim trên taskbar (trừ app cài từ Microsoft Store: mở app đó lên, chuột phải vào icon rồi chọn "Ghim vào dock").
 
 CẢNH VÀ HÌNH NỀN
-- Chuột phải vào chỗ trống trên dock > Cảnh: Hà Nội, Sài Gòn, Điện Biên Phủ, Huế, Đà Nẵng, Đà Lạt, Tam Đảo, Hà Giang, Ninh Bình, Vịnh Hạ Long, Phú Quốc, Quảng Bình, Cao Bằng, Thanh Hóa, Sa Pa, Miền Tây mùa nước nổi, Trung thu, Giáng sinh, hoặc "Mỗi ngày một nơi".
-- Trung thu tự bật từ 10 đến 16 tháng 8 âm, Giáng sinh từ 18 đến 25/12. Tắt trong menu Cảnh.
+- Chuột phải vào chỗ trống trên dock > Cảnh. Cảnh chia thành năm nhóm: Việt Nam, Thế giới, Khám phá, Sự kiện, Khác.
+- Việt Nam: Hà Nội, Sài Gòn, Điện Biên Phủ, Huế, Đà Nẵng, Đà Lạt, Tam Đảo, Hà Giang, Ninh Bình, Vịnh Hạ Long, Phú Quốc, Quảng Bình, Cao Bằng, Thanh Hóa, Sa Pa, Miền Tây mùa nước nổi, hoặc "Mỗi ngày một nơi".
+- Thế giới: Pháp, Mỹ, Nhật Bản, Lào, Trung Quốc, Nga. Bấm để chọn; "Mỗi ngày một nơi" chỉ xoay các nơi ở Việt Nam.
+- Khám phá: Tàu Thống Nhất. Khác: Thảo nguyên châu Phi. Hai nhóm này sẽ có thêm cảnh ở các bản sau.
+- Sự kiện: Tết miền Bắc, Tết miền Nam, Đêm giao thừa, Trung thu, Giáng sinh, Quốc khánh 2/9 (ban ngày có duyệt binh, ban đêm có đèn hội).
+- Trung thu tự bật từ 10 đến 16 tháng 8 âm, Giáng sinh từ 18 đến 25/12, Quốc khánh từ 30/8 đến 3/9. Tắt trong menu Cảnh.
 - "Mưa nắng theo thời tiết thật": thành phố bạn chọn đang mưa, dông, sương mù hay nắng thì cảnh trên dock và hình nền động cũng vậy. Tắt trong menu Cảnh.
 - Ngày / đêm: tự động (đêm từ 18 giờ đến 6 giờ) hoặc chọn cố định.
 - "Hình nền đi cùng cảnh" đang bật sẵn. Bỏ chọn để trả lại hình nền cũ. Nếu trước đó bạn dùng trình chiếu hoặc Windows Spotlight, dock chỉ trả lại đúng tấm ảnh lúc đó; bạn bật lại chế độ kia trong Settings.
-- "Hình nền chuyển động": cành đung đưa, lá rơi, mây, chim; ban đêm có sao. Pháo hoa chỉ có ở Đà Nẵng ban đêm và cảnh Giao thừa. Sài Gòn ban ngày có trực thăng kéo cờ, ban đêm có đèn xếp hình trên trời; Sa Pa và Hà Nội có cờ bay, Đà Nẵng có cáp treo, vòng quay và cầu Sông Hàn xoay lúc ban ngày, Ninh Bình có thuyền Tràng An, Hạ Long có thuyền buồm. Tự dừng khi cửa sổ che kín màn hình hoặc khi dùng pin. Tắt được trong menu.
+- "Hình nền chuyển động": cành đung đưa, lá rơi, mây, chim; ban đêm có sao. Pháo hoa chỉ có ở Đà Nẵng ban đêm và cảnh Giao thừa. Sài Gòn ban ngày có trực thăng kéo cờ, ban đêm có cầu Ba Son lên đèn; Sa Pa và Hà Nội có cờ bay, Đà Nẵng có cáp treo, vòng quay và cầu Sông Hàn xoay lúc ban ngày cho thuyền qua, Ninh Bình có thuyền Tràng An, Hạ Long có thuyền buồm. Tự dừng khi cửa sổ che kín màn hình hoặc khi dùng pin. Tắt được trong menu.
 - Khi bạn làm việc ở cửa sổ khác, tranh tự giảm còn 30 hình/giây cho nhẹ máy; đưa chuột tới dock hoặc nhìn màn hình nền thì về 60.
 - Máy yếu (tối đa 4 luồng CPU hoặc dưới 6 GB RAM): dock tự chạy 30 hình/giây. Nếu vẫn tốn quá 5% CPU thì tự giảm tiếp, cuối cùng để hình nền đứng yên. Muốn nhẹ nhất: bỏ chọn "Hình nền chuyển động".
-- Giữ thư mục "Hinh nen" nằm cạnh DockViet.exe. 42 ảnh 4K trong đó dùng riêng cũng được.
+- Giữ thư mục "Hinh nen" nằm cạnh DockViet.exe. 56 ảnh 4K trong đó dùng riêng cũng được.
 
 BỘ TẾT 2027
 - Chuột phải vào dock > Tết Đinh Mùi 2027: chọn Tết miền Bắc, Tết miền Nam hoặc Đêm giao thừa.
