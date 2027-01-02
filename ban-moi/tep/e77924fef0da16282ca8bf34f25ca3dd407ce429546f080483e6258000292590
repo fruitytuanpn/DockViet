@@ -1,0 +1,80 @@
+﻿DOCK VIỆT (bản 3.4.1, Windows 10 và 11)
+
+BẮT ĐẦU
+Bấm đúp DockViet.exe. Để thư mục này ở một chỗ cố định. Nếu chưa có thư mục "Hinh nen", dock tự tải về trong vài phút đầu.
+Lần đầu có cửa sổ "Chào mừng" để chọn cảnh, nơi xem thời tiết, cỡ icon. Mở lại: chuột phải vào dock > Cài đặt nhanh.
+Dock tự lấy các app bạn đang ghim trên taskbar (trừ app cài từ Microsoft Store: mở app đó lên, chuột phải vào icon rồi chọn "Ghim vào dock").
+
+CẢNH VÀ HÌNH NỀN
+- Chuột phải vào chỗ trống trên dock > Cảnh. Cảnh chia thành năm nhóm: Việt Nam, Thế giới, Khám phá, Sự kiện, Khác.
+- Việt Nam: Hà Nội, Sài Gòn, Điện Biên Phủ, Huế, Đà Nẵng, Đà Lạt, Tam Đảo, Hà Giang, Ninh Bình, Vịnh Hạ Long, Phú Quốc, Quảng Bình, Cao Bằng, Thanh Hóa, Sa Pa, Miền Tây mùa nước nổi, Khánh Hòa, Hoàng Sa – Trường Sa, hoặc "Mỗi ngày một nơi".
+- Thế giới: Pháp, Mỹ, Nhật Bản, Lào, Trung Quốc, Nga, Triều Tiên, Brazil (Rio de Janeiro), Hà Lan, Tây Ban Nha, Úc. Bấm để chọn; "Mỗi ngày một nơi" chỉ xoay các nơi ở Việt Nam.
+- Khám phá: Tàu Thống Nhất, Văn Miếu – Quốc Tử Giám, Đế chế La Mã, Ai Cập cổ đại, Bạch Đằng 938, Tuyên ngôn Độc lập 1945, Biên giới 1950, Điện Biên Phủ 1954, Ngã ba Đồng Lộc 1968, Thành cổ Quảng Trị 1972, Điện Biên Phủ trên không 1972, Chiến dịch Hồ Chí Minh 1975, Albert Einstein, Stonehenge, Tikal, Đảo Phục Sinh, đền Parthenon, Đạo Phật, khởi nghĩa Hai Bà Trưng, Hưng Đạo Đại Vương, Vua Hùng dựng nước. Khác: Thảo nguyên châu Phi, Vũ trụ, Khủng long, Đại dương xanh, Tây Du Ký. Hai nhóm này sẽ có thêm cảnh ở các bản sau.
+- Sự kiện: Tết miền Bắc, Tết miền Nam, Đêm giao thừa, Trung thu, Giáng sinh, Quốc khánh 2/9 (ban ngày có duyệt binh, ban đêm có đèn hội).
+- Trung thu tự bật từ 10 đến 16 tháng 8 âm, Giáng sinh từ 18 đến 25/12, Quốc khánh từ 30/8 đến 3/9. Tắt trong menu Cảnh.
+- "Mưa nắng theo thời tiết thật": thành phố bạn chọn đang mưa, dông, sương mù hay nắng thì cảnh trên dock và hình nền động cũng vậy. Tắt trong menu Cảnh.
+- Ngày / đêm: tự động (đêm từ 18 giờ đến 6 giờ) hoặc chọn cố định, trong menu chuột phải hoặc Cài đặt nhanh.
+- "Hình nền đi cùng cảnh" đang bật sẵn. Bỏ chọn để trả lại hình nền cũ. Nếu trước đó bạn dùng trình chiếu hoặc Windows Spotlight, dock chỉ trả lại đúng tấm ảnh lúc đó; bạn bật lại chế độ kia trong Settings.
+- "Hình nền chuyển động": cành đung đưa, lá rơi, mây, chim; ban đêm có sao. Pháo hoa chỉ có ở Đà Nẵng ban đêm và cảnh Giao thừa. Sài Gòn ban ngày có trực thăng kéo cờ, ban đêm có cầu Ba Son lên đèn; Sa Pa và Hà Nội có cờ bay, Đà Nẵng có cáp treo, vòng quay và cầu Sông Hàn xoay lúc ban ngày cho thuyền qua, Ninh Bình có thuyền Tràng An, Hạ Long có thuyền buồm. Tự dừng khi cửa sổ che kín màn hình hoặc khi dùng pin. Tắt được trong menu.
+- Khi bạn làm việc ở cửa sổ khác, tranh tự giảm còn 30 hình/giây cho nhẹ máy; đưa chuột tới dock hoặc nhìn màn hình nền thì về 60.
+- Máy yếu (tối đa 4 luồng CPU hoặc dưới 6 GB RAM): dock tự chạy 30 hình/giây. Nếu vẫn tốn quá 5% CPU thì tự giảm tiếp, cuối cùng để hình nền đứng yên. Muốn nhẹ nhất: bỏ chọn "Hình nền chuyển động".
+- Giữ thư mục "Hinh nen" nằm cạnh DockViet.exe. 122 ảnh 4K trong đó dùng riêng cũng được.
+
+BỘ TẾT 2027
+- Chuột phải vào dock > Tết Đinh Mùi 2027: chọn Tết miền Bắc, Tết miền Nam hoặc Đêm giao thừa.
+- Tự bật từ 23 tháng Chạp (30/1) đến mùng 10, đổi Bắc/Nam mỗi ngày; từ 17 giờ ngày giao thừa đến 6 giờ sáng mùng 1 là cảnh giao thừa. Nếu bạn tự chọn cảnh khác trong dịp này, dock giữ theo lựa chọn của bạn.
+- Bấm vào chú dê để nhận lì xì lời chúc.
+- Ô đồng hồ xen kẽ ngày tháng và đếm ngược đến Tết.
+- Nhạc xuân và tiếng pháo hoa: mặc định tắt, bật trong cùng menu.
+
+NHẮC LỊCH ÂM
+- Chuột phải vào dock > Nhắc ngày giỗ, rằm, mùng một: điền tên, ngày, tháng âm lịch rồi bấm Thêm. Bấm X để xóa. Bấm Xem thử để xem bóng nhắc.
+  Rê chuột vào ô giờ lúc nào cũng thấy ngày sắp tới.
+- Dock nhắc từ 3 ngày trước ở ô đồng hồ, và hiện bóng lời nhắc mỗi sáng (từ 7 giờ). Việc của hôm nay và ngày mai nhắc thêm buổi trưa (từ 11 giờ) và tối (từ 19 giờ). Rằm, mùng một, Vu Lan, ông Công ông Táo... nhắc trước 1 ngày, tắt được trong cùng cửa sổ.
+- Giỗ ngày 30 mà tháng đó chỉ có 29 ngày thì tính vào ngày 29. Năm có tháng nhuận thì tính tháng chính. Danh sách chỉ lưu trên máy này.
+
+Ô PHÁT NHẠC
+- Khi YouTube, Spotify hoặc app khác đang phát, dock tự hiện ô nhạc có ảnh bìa, tên bài và nút dừng / phát.
+- Đang nghe YouTube mà đóng thẻ hoặc tắt trình duyệt (Chrome, Edge, Cốc Cốc, Brave): dock mở lại đúng bài, đúng đoạn trong một cửa sổ nhỏ rồi thu xuống. Muốn tắt hẳn: chuột phải vào ô nhạc > Tắt nhạc. Không thích: bỏ chọn "Tắt YouTube vẫn nghe tiếp" cũng ở đó.
+- Bấm vào tên bài: thu cửa sổ đang phát xuống, nhạc vẫn chạy. Bấm lần nữa: mở lại cửa sổ.
+- Bấm nút giữa: bài sau (nếu trang có hỗ trợ). Lăn chuột: âm lượng. Chuột phải: bài sau, bài trước, thu cửa sổ.
+- Chỉ đóng riêng tab đang phát thì nhạc dừng. Tắt ô này: chuột phải vào dock > Ô phát nhạc.
+
+CÁCH DÙNG
+- Bông sen: mở Start. Chuột phải: menu hệ thống.
+- Bấm ra ngoài bảng Start hoặc Tìm kiếm, kể cả bấm lên dock: bảng đóng lại.
+- Kính lúp: mở Tìm kiếm của Windows. Windows 10 tự có nút này, Windows 11 bật trong menu chuột phải, dòng "Nút Tìm kiếm".
+- Icon app: bấm để mở, chuyển cửa sổ hoặc thu nhỏ. Bấm nút giữa: mở thêm cửa sổ. Chuột phải: ghim, đổi chỗ, đóng.
+- Rê chuột vào icon đang mở: hiện ảnh từng cửa sổ. Bấm ảnh để chuyển, bấm X (hoặc nút giữa) để đóng cửa sổ đó.
+- Số đỏ trên icon: số tin chưa đọc app ghi trên tiêu đề (Facebook, Messenger, Telegram...). Chấm đỏ: app đang gọi bạn, ví dụ Zalo có tin mới.
+- Mỗi tài khoản Chrome, Edge, Cốc Cốc có icon riêng khi bạn mở từ hai tài khoản trở lên. Chuột phải > Ghim để lần sau bấm là vào thẳng tài khoản đó. Trang web cài thành app cũng có icon riêng. Tắt trong menu chuột phải.
+- App ghim ở taskbar Windows (cả app Microsoft Store) tự sang dock, kể cả khi bạn ghim thêm sau này. Bỏ ghim khỏi dock thì nó không tự quay lại.
+- Mở cùng Windows được bật sẵn, dock lên cùng lúc với desktop (nhờ một tác vụ tên "DockViet" trong Task Scheduler, quyền thường). Tắt: chuột phải vào dock > Cài đặt nhanh, tác vụ cũng được gỡ theo.
+- Mỗi ngày một nơi: bật rồi thì bấm cảnh khác chỉ đổi riêng hôm nay, mai dock lại tự đổi. Muốn nơi nào vào ngày nào: Cài đặt nhanh, kéo nơi đó thả vào ngày bạn muốn. Tắt: chuột phải > Cảnh > bỏ chọn Mỗi ngày một nơi.
+- Ẩn icon trên desktop: chuột phải vào dock, hoặc bấm nút giữa chuột vào bông sen. Bấm lại để hiện. File vẫn còn nguyên; thoát dock thì icon tự hiện lại.
+- Đồng hồ: mở thông báo và lịch.
+- Thời tiết: bấm để cập nhật. Dock lấy thời tiết theo vị trí hiện tại nếu Windows cho phép định vị (Settings > Privacy & security > Location). Không cho phép thì chuột phải vào dock > Thời tiết, tự chọn tỉnh.
+- Mạng / loa: hiện hình dây mạng, sóng Wi-Fi hoặc cả hai theo kết nối đang dùng. Bấm để mở cài đặt nhanh. Lăn chuột để chỉnh âm lượng.
+- Ô CPU / RAM: phần trăm cả máy đang dùng, chuyển vàng từ 75, đỏ từ 90. Bấm để mở Task Manager. Tắt trong menu chuột phải.
+- Dấu ^ : mở bảng icon chạy ngầm (Zalo, Google Drive, Unikey...). Bấm trái, phải hoặc đúp như trên taskbar. Icon nào không thấy thì mở lại app đó. Cần taskbar gốc: chuột phải vào dock > Hiện taskbar gốc.
+- Hiện desktop: bấm vào góc phải dưới cùng của màn hình, hoặc vạch nhỏ ở cuối dock. Mọi cửa sổ thu xuống, bấm lần nữa để mở lại. Tắt góc màn hình trong menu chuột phải.
+- Chuột phải vào chỗ trống trên dock: cách hiển thị, cảnh, hình nền, tiết kiệm CPU, mở cùng Windows, thoát.
+- Nhiều màn hình: chạm chuột vào mép dưới màn hình nào, dock chuyển sang màn hình đó (tắt được trong menu chuột phải).
+- Ghim: kéo app, lối tắt, thư mục hoặc file từ ngoài thả vào dock. Giữ và kéo ngang một icon để đổi chỗ.
+- Giới hạn shortcut: mặc định 12, đổi trong menu chuột phải.
+- Cỡ icon: chuột phải vào dock > Cỡ icon > Nhỏ, Vừa, Lớn.
+- Khi cửa sổ che dock, dock tự ẩn. Đưa chuột xuống mép dưới màn hình để gọi lại.
+
+NẾU DOCK KHÔNG MỞ ĐƯỢC
+Dock tự mở lại ở chế độ đơn giản (không có hình nền chuyển động và chú dê). Chi tiết lỗi nằm trong nhat-ky.txt cạnh DockViet.exe.
+
+NẾU TASKBAR KHÔNG HIỆN LẠI
+Chạy "Tra lai taskbar.cmd". Nếu vẫn chưa được: Ctrl+Shift+Esc, chọn Windows Explorer, bấm Restart.
+
+TỰ CẬP NHẬT
+Mỗi ngày dock kiểm tra bản mới một lần, tải phần thay đổi rồi chuyển sang khi máy rảnh 5 phút hoặc ở lần mở sau. Ghim và cài đặt giữ nguyên. Bản mới lỗi thì tự quay về bản cũ. Tắt: chuột phải vào dock > Cập nhật.
+
+GỠ BỎ
+Bỏ chọn "Hình nền đi cùng cảnh" và "Mở cùng Windows" (nếu đã bật), chọn "Thoát và trả lại taskbar", rồi xóa thư mục này và thư mục %APPDATA%\DockViet.
+
+Thời tiết: Open-Meteo.com. Dock chỉ gửi tọa độ làm tròn khoảng 1 km của vị trí hoặc tỉnh đang chọn. Tên địa danh: GeoNames.org (CC BY 4.0), tra ngay trên máy.
